@@ -1,6 +1,6 @@
 ### Framework Functions:
 #### Numeric Functions:
-* clean_number('string') - A quick function to remove and characters and letters from a string and return only the numbers, commas, and periods.
+* [clean_number](clean_number) ('string') - A quick function to remove and characters and letters from a string and return only the numbers, commas, and periods.
 ```PHP
 echo clean_number('4f32k91025'); # will output 43291025
 ```
