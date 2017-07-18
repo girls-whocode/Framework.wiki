@@ -1,0 +1,74 @@
+### Framework Functions:
+#### Numeric Functions:
+* clean_number('string') - A quick function to remove and characters and letters from a string and return only the numbers, commas, and periods.
+```PHP
+echo clean_number('4f32k91025'); # will output 43291025
+```
+* decimal_to_fraction(num) - A function to convert a whole number with decimal or decimal to a fraction. Currently this is limited to a denominator of 128
+```PHP
+echo decimal_to_fraction(0.125); # will output 1/8
+```
+* fraction_to_decimal('string') - A function to convert a fraction to a decimal.
+```PHP
+echo fraction_to_decimal('1/8'); # will output 0.125
+```
+* is_whole_number(num) - Returns TRUE or FALSE if the number does not contain, string or a decimal
+```PHP
+echo (is_whole_number(45) ? "TRUE" : "FALSE"); # will output TRUE
+```
+* return_while_number(num) - Returns only the whole number of a decimal number
+```PHP
+echo return_whole_number(45.34); # will output 45
+```
+* return_deciaml_number(num) - Returns only the decimal portion of the number
+```PHP
+echo return_decimal_number(45.34); # will output 0.34
+```
+* ordinalize(num) - Converts the number to string and adding st, nd, rd, or th to the number
+```PHP
+echo ordinalize(3); # will output 3rd
+```
+* parity(num) - returns the parity of a number
+```PHP
+echo parity(3); # will output 0
+```
+#### Address Functions:
+* getDistanceBetweenPoints(lat1, long1, lat2, long2) - Returns an array of the calculated a birds shot distance
+```PHP
+echo getDistanceBetweenPoints(39.103119, -84.512016, 36.850769, -76.285873); # Example is Cincinnati, OH to Norfolk, VA -- will output Array
+Array ( 
+   [miles] => 474.044402345 
+   [feet] => 2502954.44438 
+   [yards] => 834318.148127 
+   [kilometers] => 762.900514648 
+   [meters] => 762900.514648 
+)
+```
+getAddressFromPoints(lat, long) - Returns nearest address from points
+```PHP
+echo getAddressFromPoints (39.103119, -84.512016)# Example is Cincinnati, OH -- will output Array
+Array (
+   [formatted_address] => 609 Walnut St, Cincinnati, OH 45202, USA 
+   [street_number_long] => 609 
+   [street_number_short] => 609 
+   [street_name_long] => Walnut Street 
+   [street_name_short] => Walnut St 
+   [street_type] => route 
+   [city_name_long] => Cincinnati 
+   [city_name_short] => Cincinnati 
+   [county_name_long] => Hamilton County 
+   [county_name_short] => Hamilton County 
+   [state_name_long] => Ohio 
+   [state_name_short] => OH 
+   [country_name_long] => United States 
+   [country_name_short] => US 
+   [zipcode_long] => 45202 
+   [zipcode_short] => 45202 
+   [zipcode_ext_long] => 1191 
+   [zipcode_ext_short] => 1191 
+)
+```
+AddressToPoints('string') - Determines best possible solution to address and returns the latitude and longitude of address given. 
+```PHP
+echo AddressToPoints ('10 Fountain Square, Cincinnati, OH 45202')# will output 39.1019474, -84.5123371
+```
