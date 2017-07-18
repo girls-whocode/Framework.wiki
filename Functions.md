@@ -39,7 +39,7 @@ echo $frac3."<br />"; # 5.125
 echo $frac4."<br />"; # 126.2578125
 echo fraction_to_decimal('1/8'); # will output 0.125
 ```
-* is_whole_number(num) - Returns TRUE or FALSE if the number does not contain, string or a decimal
+* is_whole_number(num) - Returns TRUE if the number does not contain a string, character, or decimal
 ```PHP
 # numbers may be passed as string or float
 $numbers = array(2, 2.1, 2.5, 2.9, '3', '3.1', '3.6', '3.9', 4, 5, 6.1, 6.3, 7, 7.3, 7.5, 8);
