@@ -4,7 +4,7 @@ This **Framework**, although does not have an actual name as of yet. Is the begi
 scripts compiled into one easy to use call. This framework is one of the simplest frameworks you'll ever use. This 
 system allows you to build a complete system with one call on your index page.
 
-Using the menu to the right, take a look at the Functions of this Framework. 
+Using the menu to the right, take a look at the [Functions](Functions) of this Framework. 
 
 I wanted the ability to easily create new plugins simply by placing a directory in a user defined ETC folder and it
 will _simply just work_.
