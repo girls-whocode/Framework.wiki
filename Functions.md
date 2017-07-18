@@ -15,7 +15,16 @@ echo clean_number('4f32k91025'); # will output 43291025
 
 * decimal_to_fraction(num) - A function to convert a whole number with decimal or decimal to a fraction. Currently this is limited to a denominator of 128
 ```PHP
-echo decimal_to_fraction(0.125); # will output 1/8
+$dec1 =	decimal_to_fraction(.5);
+$dec2 =	decimal_to_fraction(0.25);
+$dec3 =	decimal_to_fraction(5.125);
+$dec4 =	decimal_to_fraction(126.2578125);
+
+echo $dec1; # 1/2
+echo $dec2; # 1/4
+echo $dec3; # 5 1/8
+echo $dec4; # 126 33/128
+echo decimal_to_fraction(0.125); # 1/8
 ```
 * fraction_to_decimal('string') - A function to convert a fraction to a decimal.
 ```PHP
