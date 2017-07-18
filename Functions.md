@@ -28,10 +28,33 @@ echo decimal_to_fraction(0.125); # 1/8
 ```
 * fraction_to_decimal('string') - A function to convert a fraction to a decimal.
 ```PHP
+$frac1 = fraction_to_decimal('1/2');
+$frac2 = fraction_to_decimal('1/4');
+$frac3 = fraction_to_decimal('5 1/8');
+$frac4 = fraction_to_decimal('126 33/128');
+
+echo $frac1."<br />"; # 0.5
+echo $frac2."<br />"; # 0.25
+echo $frac3."<br />"; # 5.125
+echo $frac4."<br />"; # 126.2578125
 echo fraction_to_decimal('1/8'); # will output 0.125
 ```
 * is_whole_number(num) - Returns TRUE or FALSE if the number does not contain, string or a decimal
 ```PHP
+# numbers may be passed as string or float
+$numbers = array(2, 2.1, 2.5, 2.9, '3', '3.1', '3.6', '3.9', 4, 5, 6.1, 6.3, 7, 7.3, 7.5, 8);
+foreach ($numbers as $num) {
+    if (is_whole_number($num) {
+        echo $num.'is a whole number';
+    }
+    else {
+        echo $num.'is not a whole number';
+    }
+}
+```
+Example 2:
+```PHP
+echo (is_whole_number(12.53) ? "TRUE" : "FALSE"); # will output FALSE
 echo (is_whole_number(45) ? "TRUE" : "FALSE"); # will output TRUE
 ```
 * return_while_number(num) - Returns only the whole number of a decimal number
