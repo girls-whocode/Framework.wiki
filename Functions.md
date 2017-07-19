@@ -137,16 +137,21 @@ echo secstostr(269); # will output 4 minutes 29 seconds
 ```
 #### String Functions: 
 ```PHP
-string_continue()
-string_trim()
-string_mid_trim()
-random_passwd()
-pluralized()
+echo string_continue('Today is the day for all good men to come to the aid of their country.', 30); # will output Today is the day for all...
+echo string_trim('Today is the day for all good men to come to the aid of their country.', 5); # will output Today is the day for...
+echo string_mid_trim('Today is the day for all good men to come to the aid of their country.', 30); # will output Today is the[...]their country.
+echo random_passwd(12); # will output yJiqJReSxM34
+echo pluralize(3, 'box', 'boxes'); # will output boxes
+
 makeLink()
 getCloud()
 isemail()
-encode_email()
-highlighter_test()
+
+echo encode_email('jessica@jbrowns.com'); # will output Contact Us
+echo highlighter_text('Today is the day for all good men to come to the aid of their country', 'good men');
+# NOTE: "good men" will be bold and blue
+# will output Today is the day for all good men to come to the aid of their country
+
 qr_code()
 wordMatch()
 ```
