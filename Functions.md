@@ -1,3 +1,4 @@
+-- UNDER CONSTRUCTION --
 ### Framework Functions:
 #### Numeric Functions:
 * clean_number('string') - A quick function to remove and characters and letters from a string and return only the numbers, commas, and periods.
@@ -112,4 +113,56 @@ Array (
 AddressToPoints('string') - Determines best possible solution to address and returns the latitude and longitude of address given. 
 ```PHP
 echo AddressToPoints ('10 Fountain Square, Cincinnati, OH 45202')# will output 39.1019474, -84.5123371
+```
+#### Date Functions
+```PHP
+days_month()
+generate_calendar()
+minutestohours()
+_ago()
+remainingTime()
+secstostr()
+```
+#### String Functions: 
+````PHP
+string_continue()
+string_trim()
+string_mid_trim()
+random_passwd()
+pluralized()
+makeLink()
+getCloud()
+isemail()
+encode_email()
+highlighter_test()
+qr_code()
+wordMatch()
+```
+#### System Functions
+```PHP
+getIP()
+zip()
+unzip()
+get_client_language()
+strip_xss()
+safe_redirect()
+autoglobals()
+hitcounter()
+```
+#### Image Functions
+```PHP
+resize_image()
+show_gravatar()
+Hex2RGB()
+```
+#### Array Functions
+```PHP
+values2keys()
+strReplaceAssoc()
+is_numeric_array()
+array_changecase()
+```
+#### DataBase Functions
+```PHP
+SQLclean()
 ```
