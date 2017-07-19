@@ -28,7 +28,7 @@ I wanted to have the ability to easily create new plugins simply by placing a di
         return 'Hello World';
     }
 ```
-Your entire plugin is completed, anywhere in your entire project your type in echo helloworld(); it will display Hello World.
+Your entire plugin is completed, anywhere in your entire project your type in echo helloworld(); it will display Hello World. See the [Plugins](Plugins) section to learn more about using and creating plugins with this system.
 
 ## Getting Started
 
