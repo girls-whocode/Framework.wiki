@@ -1,7 +1,7 @@
 -- UNDER CONSTRUCTION --
 ### Framework Functions:
 #### Numeric Functions:
-* [clean_number](Clean_Number) ('string') - A quick function to remove and characters and letters from a string and return only the numbers, commas, and periods.
+* [clean_number](Clean_Number)('string') - A quick function to remove and characters and letters from a string and return only the numbers, commas, and periods.
 ```PHP
 $serialnumber = clean_number('SRV293-26731-853-US170711');
 $otherCountries = clean_number('1.542.765,23');
@@ -12,7 +12,7 @@ echo $otherCountries; # 1.542.765,23
 echo $usCurrency; # 5,235.95
 echo clean_number('4f32k91025'); # will output 43291025
 ```
-* [decimal_to_fraction](decimal_to_fraction)(num) - A function to convert a whole number with decimal or decimal to a fraction. Currently this is limited to a denominator of 128
+* [decimal_to_fraction](Decimal_to_Fraction)(num) - A function to convert a whole number with decimal or decimal to a fraction. Currently this is limited to a denominator of 128
 ```PHP
 $dec1 =	decimal_to_fraction(.5);
 $dec2 =	decimal_to_fraction(0.25);
@@ -25,7 +25,7 @@ echo $dec3; # 5 1/8
 echo $dec4; # 126 33/128
 echo decimal_to_fraction(0.125); # 1/8
 ```
-* [fraction_to_decimal](fraction_to_decimal)('string') - A function to convert a fraction to a decimal.
+* [fraction_to_decimal](Fraction_to_Decimal)('string') - A function to convert a fraction to a decimal.
 ```PHP
 $frac1 = fraction_to_decimal('1/2');
 $frac2 = fraction_to_decimal('1/4');
