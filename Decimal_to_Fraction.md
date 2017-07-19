@@ -1,4 +1,4 @@
-* [decimal_to_fraction](Decimal_to_Fraction)(num) - A function to convert a whole number with decimal or decimal to a fraction. Currently this is limited to a denominator of 128
+* [decimal_to_fraction](num) - A function to convert a whole number with decimal or decimal to a fraction. Currently this is limited to a denominator of 128.
 ```PHP
 $dec1 =	decimal_to_fraction(.5);
 $dec2 =	decimal_to_fraction(0.25);
