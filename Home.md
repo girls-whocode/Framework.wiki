@@ -6,7 +6,7 @@ This **Framework**, is the beginning work of several functions, and scripts comp
 Using the menu to the right, take a look at the [Functions](Functions) section of this Framework. If this is a framework you would like to add to your project, take a look at the [Installation](Installation) section of this Framework.
 
 ## Plugins
-I wanted to have the ability to easily create new plugins simply by placing a directory in a user defined /etc/ folder and it will _simply just work_. A quick example is: Hello World
+This is an extremely simple example of what a plugin could accomplish although I wanted to have the ability to easily create new plugins simply by placing a directory in a user defined /etc/ folder and it will _simply just work_. A quick example is: Hello World
 
 * Create the directory plg_helloworld
 * Create the file plg_helloworld.php
@@ -34,5 +34,4 @@ Your entire plugin is completed, anywhere in your entire project, type in ```ech
 
 These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
 
-Clone this project into your project directory.
-Add the fw.php to your index.php file.
+Clone this project into your project directory and add the fw.php to your index.php file. the fw.php will automatically detect if an installation is required, open your website to the file that contains the include('fw.php') and allow it to detect your system and its configured installation.
