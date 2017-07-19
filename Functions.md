@@ -1,8 +1,7 @@
 -- UNDER CONSTRUCTION --
 ### Framework Functions:
 #### Numeric Functions:
-* clean_number('string') - A quick function to remove and characters and letters from a string and return only the numbers, commas, and periods.
-
+* [clean_number](clean_number)('string') - A quick function to remove and characters and letters from a string and return only the numbers, commas, and periods.
 ```PHP
 $serialnumber = clean_number('SRV293-26731-853-US170711');
 $otherCountries = clean_number('1.542.765,23');
@@ -13,8 +12,7 @@ echo $otherCountries; # 1.542.765,23
 echo $usCurrency; # 5,235.95
 echo clean_number('4f32k91025'); # will output 43291025
 ```
-
-* decimal_to_fraction(num) - A function to convert a whole number with decimal or decimal to a fraction. Currently this is limited to a denominator of 128
+* [decimal_to_fraction](decimal_to_fraction)(num) - A function to convert a whole number with decimal or decimal to a fraction. Currently this is limited to a denominator of 128
 ```PHP
 $dec1 =	decimal_to_fraction(.5);
 $dec2 =	decimal_to_fraction(0.25);
@@ -27,7 +25,7 @@ echo $dec3; # 5 1/8
 echo $dec4; # 126 33/128
 echo decimal_to_fraction(0.125); # 1/8
 ```
-* fraction_to_decimal('string') - A function to convert a fraction to a decimal.
+* [fraction_to_decimal](fraction_to_decimal)('string') - A function to convert a fraction to a decimal.
 ```PHP
 $frac1 = fraction_to_decimal('1/2');
 $frac2 = fraction_to_decimal('1/4');
@@ -40,7 +38,7 @@ echo $frac3."<br />"; # 5.125
 echo $frac4."<br />"; # 126.2578125
 echo fraction_to_decimal('1/8'); # will output 0.125
 ```
-* is_whole_number(num) - Returns TRUE if the number does not contain a string, character, or decimal
+* [is_whole_number](is_whole_number)(num) - Returns TRUE if the number does not contain a string, character, or decimal
 ```PHP
 # numbers may be passed as string or float
 $numbers = array(2, 2.1, 2.5, 2.9, '3', '3.1', '3.6', '3.9', 4, 5, 6.1, 6.3, 7, 7.3, 7.5, 8);
@@ -58,24 +56,24 @@ Example 2:
 echo (is_whole_number(12.53) ? "TRUE" : "FALSE"); # will output FALSE
 echo (is_whole_number(45) ? "TRUE" : "FALSE"); # will output TRUE
 ```
-* return_while_number(num) - Returns only the whole number of a decimal number
+* [return_while_number](return_while_number)(num) - Returns only the whole number of a decimal number
 ```PHP
 echo return_whole_number(45.34); # will output 45
 ```
-* return_deciaml_number(num) - Returns only the decimal portion of the number
+* [return_deciaml_number](return_deciaml_number)(num) - Returns only the decimal portion of the number
 ```PHP
 echo return_decimal_number(45.34); # will output 0.34
 ```
-* ordinalize(num) - Converts the number to string and adding st, nd, rd, or th to the number
+* [ordinalize](ordinalize)(num) - Converts the number to string and adding st, nd, rd, or th to the number
 ```PHP
 echo ordinalize(3); # will output 3rd
 ```
-* parity(num) - returns the parity of a number
+* [parity](parity)(num) - returns the parity of a number
 ```PHP
 echo parity(3); # will output 0
 ```
 #### Address Functions:
-* getDistanceBetweenPoints(lat1, long1, lat2, long2) - Returns an array of the calculated a birds shot distance
+* [getDistanceBetweenPoints](getDistanceBetweenPoints)(lat1, long1, lat2, long2) - Returns an array of the calculated a birds shot distance
 ```PHP
 echo getDistanceBetweenPoints(39.103119, -84.512016, 36.850769, -76.285873); # Example is Cincinnati, OH to Norfolk, VA -- will output Array
 Array ( 
@@ -86,7 +84,7 @@ Array (
    [meters] => 762900.514648 
 )
 ```
-getAddressFromPoints(lat, long) - Returns nearest address from points
+[getAddressFromPoints](getAddressFromPoints)(lat, long) - Returns nearest address from points
 ```PHP
 echo getAddressFromPoints (39.103119, -84.512016)# Example is Cincinnati, OH -- will output Array
 Array (
@@ -110,11 +108,12 @@ Array (
    [zipcode_ext_short] => 1191 
 )
 ```
-AddressToPoints('string') - Determines best possible solution to address and returns the latitude and longitude of address given. 
+[AddressToPoints](AddressToPoints)('string') - Determines best possible solution to address and returns the latitude and longitude of address given. 
 ```PHP
 echo AddressToPoints ('10 Fountain Square, Cincinnati, OH 45202')# will output 39.1019474, -84.5123371
 ```
 #### Date Functions
+[days_month](days_month)('$month', '$year') - Will return the total number of days in a given month, if year is omitted, it will return the days for the current year.
 ```PHP
 echo days_month('2', '2014'); # will output 28
 echo generate_calendar('2017', '01'); # will output
