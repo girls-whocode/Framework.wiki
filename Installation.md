@@ -34,3 +34,5 @@ require("bin/fw.php");
 ```
 
 If you would like to have the framework accessible to your entire PHP application, use the auto_prepend_file to your php.ini
+
+{{console}}
