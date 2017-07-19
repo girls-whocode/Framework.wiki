@@ -1,7 +1,7 @@
 -- UNDER CONSTRUCTION --
 ### Framework Functions:
 #### Numeric Functions:
-* [clean_number](clean_number)('string') - A quick function to remove and characters and letters from a string and return only the numbers, commas, and periods.
+* [clean_number](Clean Number)('string') - A quick function to remove and characters and letters from a string and return only the numbers, commas, and periods.
 ```PHP
 $serialnumber = clean_number('SRV293-26731-853-US170711');
 $otherCountries = clean_number('1.542.765,23');
