@@ -1,6 +1,26 @@
 ### Installing
 Installation is extremely simple. Just copy the files and folders in the Framework directory into your root directory. Although you may copy these files to any location, this documentation is based on the root directory.
 
+#### Prerequisites
+##### PHP 5.4, 5.5, 5.6, 7.0 or greater
+* bcmath
+* bz2
+* curl
+* date
+* dom
+* ereg
+* exif
+* gd
+* mbstring
+* mcrypt
+* session
+* xml
+* xmlreader
+* xmlrpc
+* xmlwriter
+* zip
+* zlib
+
 #### Folder Paths
 /bin/ - This folder contains the config and fw files
 /etc/ - This folder contains the plugins, components, and modules
