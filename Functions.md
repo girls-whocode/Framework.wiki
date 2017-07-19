@@ -116,12 +116,24 @@ echo AddressToPoints ('10 Fountain Square, Cincinnati, OH 45202')# will output 3
 ```
 #### Date Functions
 ```PHP
-days_month()
-generate_calendar()
-minutestohours()
-_ago()
-remainingTime()
-secstostr()
+echo days_month('2', '2014'); # will output 28
+echo generate_calendar('2017', '01'); # will output
+/*
+            January 2017
+Sun   Mon   Tue   Wed   Thu   Fri   Sat
+ 1     2     3     4     5     6     7
+ 8     9    10    11    12    13    14
+15    16    17    18    19    20    21
+22    23    24    25    26    27    28
+29    30    31
+*/
+
+echo minutestohours(494); # will output 08:14
+echo _ago(45); # will output 4 decades
+# Notice how remaingTime() will automatically reduce the time in the output:
+echo remainingTime(date('Y-m-d', strtotime('+5 years +4 month +2 weeks +5 days +18 hours +43 minutes +31 seconds'))); 
+# will output 5 years 4 months 3 weeks 21 hours 59 minutes 56 seconds remaining
+echo secstostr(269); # will output 4 minutes 29 seconds
 ```
 #### String Functions: 
 ```PHP
