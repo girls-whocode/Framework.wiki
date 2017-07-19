@@ -1,1 +1,1 @@
-##### [Installation](Installation) | [Functions](Functions) | [Plugins](Plugins)
+##### [Home](Home) | [Installation](Installation) | [Functions](Functions) | [Plugins](Plugins)
