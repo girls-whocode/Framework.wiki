@@ -1,4 +1,4 @@
-<h1>Clean Number</h1>
+# Clean Number
 
 * [clean_number](clean_number)('string') - A quick function to remove all non-numeric characters and letters from a string and return only the numeric portion of the string.
 ```PHP
