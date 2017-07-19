@@ -124,7 +124,7 @@ remainingTime()
 secstostr()
 ```
 #### String Functions: 
-````PHP
+```PHP
 string_continue()
 string_trim()
 string_mid_trim()
